@@ -1,0 +1,16 @@
+{
+	"manifest_version": 2,
+	"name": "Duolingo no nag",
+	"version": "2025.8.20",
+	"developer": {
+		"name": "Katharine Chui",
+		"url": "https://github.com/Kethen/duoling_no_nag"
+	},
+	"description": "Stop super animation from interrupting your learning",
+
+	"background": {
+		"scripts": ["duolingo_user.js"]
+	},
+
+	"permissions": ["*://*.duolingo.com/*/users/*", "webRequest", "webRequestBlocking"]
+}
